@@ -1,0 +1,37 @@
+{
+  "collections": {
+    "users": {
+      "documents": {
+        "{userId}": {
+          "fields": {
+            "isDarkMode": "boolean",
+            "isBiometricLockEnabled": "boolean",
+            "masterSecretCode": "string",
+            "customGeminiApiKey": "string",
+            "isHighThinkingEnabled": "boolean",
+            "isFloatingButtonEnabled": "boolean",
+            "updatedAt": "timestamp"
+          },
+          "collections": {
+            "messages": {
+              "documents": {
+                "{messageId}": {
+                  "fields": {
+                    "sender": "string",
+                    "text": "string",
+                    "imageBase64": "string?",
+                    "videoUri": "string?",
+                    "timestamp": "timestamp",
+                    "modelUsed": "string?",
+                    "isHighThinking": "boolean",
+                    "autoExecutedAction": "string?"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
